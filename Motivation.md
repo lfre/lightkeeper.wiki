@@ -10,6 +10,6 @@ In a CI/CD environment, tracking performance changes *after* a merge/release cre
 
 Although, Github [does not provide a `warning` status](https://twitter.com/lfredolo/status/1120341235313598465). Lightkeeper provides a warning setting to stay on top of refactoring, and/or track trends.
 
-Most importantly, the `reportOnly` setting, lets you integrate performance gradually. This allows reports to start appearing without a failing status, so your team can be aware of their performance impact, while optimizations and awareness takes place.
+Most importantly, the `reportOnly` setting, lets you integrate performance gradually. This allows reports to start appearing without a failing status, so you and your team can be aware of the performance impact each Pull Request will bring, while optimizations and awareness takes place.
 
 Whether you’re just beginning your Performance efforts, or trying to maintain them, I hope Lightkeeper can help you.
