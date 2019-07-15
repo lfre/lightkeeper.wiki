@@ -57,8 +57,7 @@ There are 4 available options:
 	| threshold | _Number_ | A number that will subtracted from target | — |
 	| warning | _Number_ | A number added to threshold | 25% of threshold |
 
-- **budgets** - Resource Size/Count budgets (LightWallet)
-	An array of [LightWallet budgets](https://developers.google.com/web/tools/lighthouse/audits/budgets) (Resource Sizes, Resource Counts)
+- **budgets** - An array of [LightWallet budgets](https://developers.google.com/web/tools/lighthouse/audits/budgets) (Resource Sizes, Resource Counts)
 
 	Lightkeeper additions: `threshold`, `warning` for each budget. E.g:
 
