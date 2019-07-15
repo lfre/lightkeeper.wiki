@@ -67,8 +67,8 @@ There are 4 available options:
           {
             "resourceType": "script",
             "budget": 300,
-			"threshold" : 100,
-			"warning" : 20
+            "threshold" : 100,
+            "warning" : 20
           }
 	]
 	```
