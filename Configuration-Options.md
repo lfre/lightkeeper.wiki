@@ -19,7 +19,7 @@ Routes can be either a `string`, or an `object`. It can extend the `baseURL`, or
 | `{commit_hash:n}` | A trimmed SHA, where `n` is a digit. |
 | *`{target_url}` | The target url from the Github Response. |
 
-* Available for statuses and deployments.
+\* Available for statuses and deployments.
 
 </details>
 
