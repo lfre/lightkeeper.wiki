@@ -10,6 +10,7 @@ Routes can be either a `string`, or an `object`. It can extend the `baseURL`, or
 <summary>
 	URL Macros
 </summary>
+
 | Macro | Details |
 | ----  | ------  |
 | `{pr_number}` | The Pull Request Number. |
@@ -17,6 +18,7 @@ Routes can be either a `string`, or an `object`. It can extend the `baseURL`, or
 | `{commit_hash}` | The full commit SHA. |
 | `{commit_hash:n}` | A trimmed SHA, where `n` is a digit. |
 | *`{target_url}` | The target url from the Github Response. |
+
 </details>
 
 Configuration object for routes:
