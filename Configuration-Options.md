@@ -29,6 +29,7 @@ Configuration object for routes:
 If `settings` is an object, it can extend a global or shared setting, and override properties on top.
 
 | Name | Type(s) | Description | Default |
+| --- | --- | --- | --- |
 | extends | _Boolean_ / _String_ | The shared setting name, or `true` for global | N/A |
 
 ## Settings
