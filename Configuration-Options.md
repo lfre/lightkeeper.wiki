@@ -100,10 +100,12 @@ There are 4 available options:
 
 ## Shared Settings
 
-Key/value pairs of setting objects.
+Key/value pairs of setting objects. `sharedSettings` is a single top-level object. `extends` can only be `true` to prevent recursion.
 
 ```json
-"my-custom-setting" : {
-	"categories: {...}
+"sharedSettings" : {
+	"my-custom-setting" : {
+		"categories: {...}
+	}
 }
 ```
