@@ -14,12 +14,16 @@ Routes can be either a `string`, or an `object`. It can extend the `baseURL`, or
 | Macro | Details |
 | ----  | ------  |
 | `{pr_number}` | The Pull Request Number. |
-| `{branch}` | The branch name. |
+| `{repo}` | A _slugified_ repo name. |
+| `{branch}` | A _slugified_ branch name. |
 | `{commit_hash}` | The full commit SHA. |
 | `{commit_hash:n}` | A trimmed SHA, where `n` is a digit. |
 | *`{target_url}` | The target url from the Github Response. |
+| **`{environment_url}` | The url from the Deployment status. |
 
 \* Available for statuses and deployments.
+
+\** Available for deployments only.
 
 </details>
 
