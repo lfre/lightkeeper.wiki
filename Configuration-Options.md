@@ -108,9 +108,9 @@ Key/value pairs of setting objects. `sharedSettings` is a single top-level prope
 
 ```json
 "sharedSettings" : {
-	"my-custom-setting" : {
-        "extends": true,
-		"categories: {...}
-	}
+    "my-custom-setting" : {
+       "extends": true,
+       "categories: {...}
+    }
 }
 ```
